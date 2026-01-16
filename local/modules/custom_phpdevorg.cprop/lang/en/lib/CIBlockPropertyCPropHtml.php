@@ -1,0 +1,21 @@
+<?php
+$MESS['CPROPHTML_DESC'] = 'Complex property with HTML editor';
+$MESS['CPROPHTML_EDITOR_NAME'] = 'HTML editor (for complex properties)';
+$MESS['CPROPHTML_HIDE_TEXT'] = 'Hide';
+$MESS['CPROPHTML_SHOW_TEXT'] = 'Show';
+$MESS['CPROPHTML_CLEAR_TEXT'] = 'Clear';
+$MESS['CPROPHTML_ERROR_INCORRECT_SETTINGS'] = 'Field list in property settings is not filled';
+$MESS['CPROPHTML_ROWS'] = 'Editor height (in rows)';
+$MESS['CPROPHTML_DEFAULT_VALUE'] = 'Default value';
+$MESS['CPROPHTML_FILE_DELETE'] = 'Delete file';
+$MESS['CPROPHTML_SETTING_BTN_ADD'] = 'Add more';
+$MESS['CPROPHTML_SETTINGS_TITLE'] = 'Complex property fields list';
+$MESS['CPROPHTML_SETTING_FIELD_TITLE'] = 'Title';
+$MESS['CPROPHTML_SETTING_FIELD_SORT'] = 'Sort';
+$MESS['CPROPHTML_SETTING_FIELD_TYPE'] = 'Type';
+$MESS['CPROPHTML_FIELD_TYPE_STRING'] = 'String';
+$MESS['CPROPHTML_FIELD_TYPE_FILE'] = 'File';
+$MESS['CPROPHTML_FIELD_TYPE_TEXT'] = 'Text';
+$MESS['CPROPHTML_FIELD_TYPE_DATE'] = 'Date';
+$MESS['CPROPHTML_FIELD_TYPE_ELEMENT'] = 'Bind to element';
+$MESS['CPROPHTML_FIELD_TYPE_HTML'] = 'HTML editor';

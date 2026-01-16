@@ -1,0 +1,21 @@
+<?php
+$MESS['CPROPHTML_DESC'] = 'Комплексное свойство с HTML-редактором';
+$MESS['CPROPHTML_EDITOR_NAME'] = 'HTML-редактор (для комплексных свойств)';
+$MESS['CPROPHTML_HIDE_TEXT'] = 'Скрыть';
+$MESS['CPROPHTML_SHOW_TEXT'] = 'Показать';
+$MESS['CPROPHTML_CLEAR_TEXT'] = 'Очистить';
+$MESS['CPROPHTML_ERROR_INCORRECT_SETTINGS'] = 'Список полей в настройках свойства не заполнен';
+$MESS['CPROPHTML_ROWS'] = 'Высота редактора (в строках)';
+$MESS['CPROPHTML_DEFAULT_VALUE'] = 'Значение по умолчанию';
+$MESS['CPROPHTML_FILE_DELETE'] = 'Удалить файл';
+$MESS['CPROPHTML_SETTING_BTN_ADD'] = 'Добавить еще';
+$MESS['CPROPHTML_SETTINGS_TITLE'] = 'Список полей комплексного свойства';
+$MESS['CPROPHTML_SETTING_FIELD_TITLE'] = 'Название';
+$MESS['CPROPHTML_SETTING_FIELD_SORT'] = 'Сортировка';
+$MESS['CPROPHTML_SETTING_FIELD_TYPE'] = 'Тип';
+$MESS['CPROPHTML_FIELD_TYPE_STRING'] = 'Строка';
+$MESS['CPROPHTML_FIELD_TYPE_FILE'] = 'Файл';
+$MESS['CPROPHTML_FIELD_TYPE_TEXT'] = 'Текст';
+$MESS['CPROPHTML_FIELD_TYPE_DATE'] = 'Дата';
+$MESS['CPROPHTML_FIELD_TYPE_ELEMENT'] = 'Привязка к элементу';
+$MESS['CPROPHTML_FIELD_TYPE_HTML'] = 'HTML-редактор';
